@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <script src="sketch.js"></script>
+  <title>Sketch Name</title> <!--Update your title here-->
+  <!--Add style to your code within the style tag <style></style>
+  Read the W3Schools CSS Intro for more: https://www.w3schools.com/css/css_intro.asp 
+  -->
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 2em;
+      /*padding: 1em;*/
+      color: #e01c8f;
+      background-color: #1ce06d;
+    }
+
+    a {
+      color: rgb(0,0,255);
+    }
+
+    a:hover {
+      text-decoration: dashed;
+    }
+
+    h1 {
+      /* Insert your own style here */
+    }
+
+    h2 {
+      /* Insert your own style here */
+    }
+  </style>
+</head>
+
+<body>
+    <h1>Hand mixer</h1>
+    <p>For this week's code homework, I wanted to create a simple code that would allow me to learn more and code with the ml5.js library. As an audio person, I always want to push the idea of how sound could be use with interfaces, since sound has always been used with binary interfaces that usually takes the motion and feel away, similar to playing an instrument. I wanted to make a mixer that could be controlled with my hand, where each finger has a designated track, having a finger up would arm the track, and putting down the finger would mute that track. I had the stems of Rolling Stone's Gimme Shelter, which I used for this assignment and code to test it out. </p>
+    <p>To get the code work I used the ml5.js and p5.sound libraries. I also used Melody's hand-model code as a starter for my code. The code starts by creating global variables and arrays, they hold the handpose (holds the hand tracking model), video (holding the webcam), hands (and an array that registers how many hands the code sees), trackfiles (an array of all the sound tracks file name and location), tip name (array of the names of the tip of the fingers), kuncklenames (array of the names of knuckle part of the fingers), tracks (an array that will hold the tracks), and a boolean variable "started" (which checks wether the sound has started).</p>
+    <p>In setup, the code draws the canvas and loads the trained hand model, where using the parameters we set the hand count as only one (since the code only reads one hand). The code then begins setting up the video element of the code, asking the user to allow camera access, the size of the of the video, and a hide function (since p5 adds the video element automatically, the code already draws the video in the draw function, hence why we need to hide the extra video). A for loop runs three times, assigning each slot of the track array the sound file object, position 0 is the drums, 1 is the guitar 1, 2 is guitar 2. The detectstart function essentially makes the code continuously try and detect any hands from the video, using the gothands function. This function is called many times per second, returning an array that illustrates if there's a hand detected or not.</p>
+    <p>The draw function is next, it first checks wether the sound files played by checking the started boolean variable. Before the audio starts, the code prints a prompt asking the user to click anywhere on the screen to start the code, once done, the code will begin drawing everything within the draw function. The video output gets mirrored by using translate and scale, this is so the video does not look weird to the user since it might seem flipped; it then draws the webcam frame every frame using the image() function. The mixer element comes into play, the code checks whether the code detects a hand or not, using an if statement. It then runs through all the possible fingers and assigns them the corresponding tip and knuckle names. Then the code checks each fingers y position, comparing the point's y and knuckles' y position, using an if statement when the tip is higher in poistion than the knuckle position, if so the stem of that fingers begins playing, using the .volume function to either mute the specified track or unmute it. Furthermore it draws a circle on each of the corresponding fingers, where a green circle indicates that the track is armed and a red circle if the track is unarmed.</p>
+    <p>Finally, the code uses the mousepressed function to start the code, by changing the "started" boolean variable to true and playing all the sound files at the same time using a for loop and a .loop function to keep looping the same song over and over once it ends. </p>
+    <p>I wished I had more time to focus on this assignment this week, since we had readings, reflection, and the quiz. I would have added  visualizers, where each individual tracks would have a unique visual element. I also wanted to add sound effects that could be attached to each of the tracks, like delay, pitchshifter, reverb, and EQ.</p>
+    <p>I also had trouble with the stems I had, since they are raw stems, same parts of the song can feel empty since these tracks rely on other tracks that are outside of this code. This is how the accumulation of tracks being played could sound off at times. </p>
+    
+    
+    <p><a href="index.html" target="_blank">Link to sketch</a></p>
+
+
+</body>
+</html>

@@ -5,7 +5,7 @@ let secondStart = 0;
 function setup() {
   let canvas = createCanvas(600, 600);
   angleMode(DEGREES);
-  canvas.parent('week5-sketch'); // do not delete - links to your index.html pages (description)
+  canvas.parent('sketch5'); // do not delete - links to your index.html pages (description)
 }
 
 function draw() {
