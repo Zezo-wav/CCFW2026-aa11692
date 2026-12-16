@@ -1,0 +1,992 @@
+neighborhood,decade,median_rent,median_income,pct_hispanic,pct_black,pct_white,pct_asian,pct_foreign_born
+"Airport",1970,1036.3,82725.5,,,,,6.1
+"Airport",1980,,72705.8,,,,,
+"Airport",1990,,87441.5,,,,,
+"Allerton-Pelham Gardens",2000,1041.1,74484.8,25,30.9,36.3,5.6,29.7
+"Allerton-Pelham Gardens",2010,1237.2,75102.8,28.6,32.3,27.7,9.3,32.9
+"Allerton-Pelham Gardens",2020,1349.9,76630,35.2,33,19.8,9.5,36.3
+"Annadale-Huguenot-Prince's Bay-Eltingville",2000,1122.4,103636,4.2,0.5,91.2,3.5,11.2
+"Annadale-Huguenot-Prince's Bay-Eltingville",2010,1336.3,99659.7,8.3,0.3,87.3,3.3,13.7
+"Annadale-Huguenot-Prince's Bay-Eltingville",2020,1146.2,111429.5,9.5,0.9,84.3,4.4,14.3
+"Arden Heights",2000,1048.9,105588.5,7.5,1.3,85.6,5.1,11.3
+"Arden Heights",2010,1138.9,99964.2,11.5,1.6,80.1,6.3,15.1
+"Arden Heights",2020,1133.6,92731.1,14.9,1,76.9,5.9,14.8
+"Astoria",1970,563.5,53716.5,,,,,34
+"Astoria",1980,,41450.7,,,,,
+"Astoria",1990,,54391.5,,,,,
+"Astoria",2000,1018.9,53054.1,27.5,4.3,44.8,17.5,53.4
+"Astoria",2010,1318.4,60655.8,28.3,4.7,51.3,13.5,43.2
+"Astoria",2020,1579.1,74243.9,25.1,4.1,50.8,16.9,38.9
+"Auburndale",1970,958.4,81265.1,,,,,14.3
+"Auburndale",1980,,71035.3,,,,,
+"Auburndale",1990,,87113.2,,,,,
+"Auburndale",2000,1295.4,86980.8,9.8,0.7,58.3,28.4,40.9
+"Auburndale",2010,1613,79419.5,13.3,0.8,42.1,41.8,48
+"Auburndale",2020,1792.7,77523.8,12.5,0.4,34.8,50.4,50.9
+"Baisley Park",1970,822.5,53368.3,,,,,4.1
+"Baisley Park",1980,,49198.1,,,,,
+"Baisley Park",1990,,67017.9,,,,,
+"Baisley Park",2000,1016.3,61633.5,6.2,90.8,0.8,1.2,21.4
+"Baisley Park",2010,1269.8,69140.8,10.9,77.7,0.6,4.5,34.5
+"Baisley Park",2020,1398.5,74065.9,13.1,67,1.4,7.5,38.4
+"Bath Beach",1970,718.4,60805.6,,,,,19
+"Bath Beach",1980,,46360.4,,,,,
+"Bath Beach",1990,,58269.2,,,,,
+"Bath Beach",2000,987,54026.5,8,0.9,68.9,19.6,44.5
+"Bath Beach",2010,1122.6,59465.9,12.1,2,53.6,31.4,43.7
+"Bath Beach",2020,1375.5,68863.8,18.5,1.5,39.4,37.7,52.3
+"Battery Park City-Lower Manhattan",1970,359.6,16313.1,,,,,22.3
+"Battery Park City-Lower Manhattan",1980,,59592.9,,,,,
+"Battery Park City-Lower Manhattan",1990,,100600.2,,,,,
+"Battery Park City-Lower Manhattan",2000,2449.6,125304.4,6.3,5.2,68.3,18.3,25.5
+"Battery Park City-Lower Manhattan",2010,2051.1,148138.7,9.7,3,65.4,19,30.1
+"Battery Park City-Lower Manhattan",2020,3125.7,179241.6,7.5,2.2,67.1,19.4,26.8
+"Bay Ridge",1970,637.4,62813.5,,,,,18.8
+"Bay Ridge",1980,,51234,,,,,
+"Bay Ridge",1990,,67029.2,,,,,
+"Bay Ridge",2000,1061.8,66338.3,12,1.7,69.6,12.5,36.8
+"Bay Ridge",2010,1299.9,65165.8,16.1,1.3,66.7,13.9,33.7
+"Bay Ridge",2020,1490.1,80686.8,18.3,3,60.4,15.4,33.5
+"Bayside-Bayside Hills",1970,926.7,80912.1,,,,,13.8
+"Bayside-Bayside Hills",1980,,70918.3,,,,,
+"Bayside-Bayside Hills",1990,,90366.5,,,,,
+"Bayside-Bayside Hills",2000,1305.3,87372.3,10.5,3.4,59.3,25.4,35.4
+"Bayside-Bayside Hills",2010,1640.1,85737.1,13.4,2.4,47,33.8,40.6
+"Bayside-Bayside Hills",2020,1713.4,89573.3,11.2,2.8,38.2,46.5,43.1
+"Bedford",1970,527.9,34337.2,,,,,7
+"Bedford",1980,,22898.1,,,,,
+"Bedford",1990,,30563.1,,,,,
+"Bedford",2000,715.9,33224.3,23.1,70.5,4.1,1,20.7
+"Bedford",2010,1076.3,41004.2,18.7,50.7,26.1,2.7,19.1
+"Bedford",2020,1360.3,53729.9,20,35.7,39.5,3,18.1
+"Bedford Park-Fordham North",2000,900.6,38476,62.1,19.1,9.8,6.6,36.7
+"Bedford Park-Fordham North",2010,1054.1,33924.9,68.3,17.9,7.6,4.8,39.4
+"Bedford Park-Fordham North",2020,1169.5,39211.9,76.1,14.6,4.4,3.5,43.5
+"Bellerose",1970,814.7,74191.2,,,,,11.2
+"Bellerose",1980,,71426.9,,,,,
+"Bellerose",1990,,85901,,,,,
+"Bellerose",2000,1063.9,79664.2,13.6,7,50.3,26.8,32.3
+"Bellerose",2010,1375.2,86520.1,14.9,6.2,35.5,38.5,37.8
+"Bellerose",2020,1682.6,93504,22.1,8.1,25.2,40.2,44
+"Belmont",2000,764.3,24105.5,53,18.2,24,2.8,28.4
+"Belmont",2010,969.4,23840.8,59.7,18.1,18.9,2.2,31.4
+"Belmont",2020,1077.2,30577.9,61.5,17.6,16.7,2.6,32.8
+"Bensonhurst East",1970,640.3,60362.3,,,,,24.5
+"Bensonhurst East",1980,,45341.8,,,,,
+"Bensonhurst East",1990,,53689.9,,,,,
+"Bensonhurst East",2000,971.8,49715.8,9.1,0.6,64,24.7,52.5
+"Bensonhurst East",2010,1095.8,48307.8,12.1,0.8,47.2,38.6,57.5
+"Bensonhurst East",2020,1274.3,56953.8,14.1,1.3,40.6,40.7,56.3
+"Bensonhurst West",1970,609.3,58154.7,,,,,25.8
+"Bensonhurst West",1980,,43594.7,,,,,
+"Bensonhurst West",1990,,54104.7,,,,,
+"Bensonhurst West",2000,997.6,50717.7,8.8,0.4,63.8,24.8,51.7
+"Bensonhurst West",2010,1148.1,49656.9,14.4,0.6,46.9,37.1,53.9
+"Bensonhurst West",2020,1350.8,55526.2,17,0.9,37.6,42.4,55.8
+"Borough Park",1970,598.8,53113.5,,,,,31
+"Borough Park",1980,,41425.7,,,,,
+"Borough Park",1990,,48286.9,,,,,
+"Borough Park",2000,985.2,41606.4,9.6,0.9,75.6,10.9,35.4
+"Borough Park",2010,1209.4,42248.2,10.4,0.6,76.5,12.2,30
+"Borough Park",2020,1354.5,44850.5,8.6,1.1,76.8,12.4,23.8
+"Breezy Point-Belle Harbor-Rockaway Park-Broad Channel",1970,903.8,72194.4,,,,,15
+"Breezy Point-Belle Harbor-Rockaway Park-Broad Channel",1980,,63661.7,,,,,
+"Breezy Point-Belle Harbor-Rockaway Park-Broad Channel",1990,,83795,,,,,
+"Breezy Point-Belle Harbor-Rockaway Park-Broad Channel",2000,966.3,81661.3,7.3,4.7,85.4,2.1,11.2
+"Breezy Point-Belle Harbor-Rockaway Park-Broad Channel",2010,1214.2,88402.2,12.7,7.1,77.5,1.5,12.9
+"Breezy Point-Belle Harbor-Rockaway Park-Broad Channel",2020,1343.4,94483.3,13.9,5.6,75.5,2.9,14.2
+"Briarwood-Jamaica Hills",1970,997.5,73233,,,,,29
+"Briarwood-Jamaica Hills",1980,,60705.3,,,,,
+"Briarwood-Jamaica Hills",1990,,75576.7,,,,,
+"Briarwood-Jamaica Hills",2000,1080.7,66827.7,23.1,15.4,26,30.9,56.3
+"Briarwood-Jamaica Hills",2010,1362.4,65594.3,25.7,11.6,21.1,35.7,55.1
+"Briarwood-Jamaica Hills",2020,1559.4,69830.3,25.8,11.9,17.1,39.2,55.3
+"Brighton Beach",1970,714,44430.4,,,,,34
+"Brighton Beach",1980,,33593.1,,,,,
+"Brighton Beach",1990,,38539.9,,,,,
+"Brighton Beach",2000,917.2,34988.2,14.2,1.5,66.4,15.8,69.7
+"Brighton Beach",2010,1047.6,43524.5,13.1,1.2,69.9,13.2,69
+"Brighton Beach",2020,1186.2,45899.2,10.3,0.6,72.3,12.8,69.6
+"Bronxdale",2000,856,41657.5,41.9,29.9,22.2,3.6,31.3
+"Bronxdale",2010,994.1,40011.4,50.1,29,14.9,4.2,37.8
+"Bronxdale",2020,1151.1,41753.6,52.9,27.1,14.1,3.6,35
+"Brooklyn Heights-Cobble Hill",1970,833.7,55318.6,,,,,15.3
+"Brooklyn Heights-Cobble Hill",1980,,59108.5,,,,,
+"Brooklyn Heights-Cobble Hill",1990,,97211.7,,,,,
+"Brooklyn Heights-Cobble Hill",2000,1304.1,104243.9,7.6,7.3,77.6,6,14.5
+"Brooklyn Heights-Cobble Hill",2010,1901.1,120168.3,7.4,5.3,76.5,7.1,19.2
+"Brooklyn Heights-Cobble Hill",2020,2214.1,141624.3,6.4,5.6,74.3,8.6,14.9
+"Brownsville",1970,552,32886.9,,,,,8.5
+"Brownsville",1980,,24266.5,,,,,
+"Brownsville",1990,,38063.7,,,,,
+"Brownsville",2000,563.6,27735.1,17.5,80.6,0.6,0.8,23.6
+"Brownsville",2010,764.5,29424.5,18.7,78.2,0.7,1.2,26.4
+"Brownsville",2020,779.3,25009,24.5,71.4,1.1,1.4,26.8
+"Bushwick North",1970,481.6,38442.9,,,,,20
+"Bushwick North",1980,,22297.1,,,,,
+"Bushwick North",1990,,33686.5,,,,,
+"Bushwick North",2000,863.5,33725.3,77.7,10.9,4.1,5.4,40.2
+"Bushwick North",2010,1190.1,42115.8,75,8.5,9.6,5.9,45
+"Bushwick North",2020,1469.2,54066.9,62.8,10.1,18.6,6.1,36.2
+"Bushwick South",1970,542,35104.6,,,,,9.4
+"Bushwick South",1980,,22306.7,,,,,
+"Bushwick South",1990,,29954,,,,,
+"Bushwick South",2000,771.7,32619.3,59.2,36.3,2.3,1.2,27.2
+"Bushwick South",2010,1121.4,40695.3,60,27.1,9.2,2.2,30.6
+"Bushwick South",2020,1363.4,56314.1,49.4,24.6,19.5,3.9,26.5
+"Cambria Heights",1970,806.7,80104.5,,,,,15.7
+"Cambria Heights",1980,,73958.6,,,,,
+"Cambria Heights",1990,,103274.7,,,,,
+"Cambria Heights",2000,1176.3,94730.6,4.1,92.1,2.5,0.6,37.9
+"Cambria Heights",2010,1398.2,90657.3,5.1,89.9,1.6,2.1,40.7
+"Cambria Heights",2020,1500.2,103274.1,6.4,89.9,1,0.4,39.2
+"Canarsie",1970,913.7,71734,,,,,14.4
+"Canarsie",1980,,57512.7,,,,,
+"Canarsie",1990,,70487.7,,,,,
+"Canarsie",2000,1096.2,68897.4,9.3,69.3,15.8,4.6,42.9
+"Canarsie",2010,1268.9,71776.6,8.6,82.2,5.5,2.7,46.8
+"Canarsie",2020,1342.6,73754.2,7.5,83.7,4.5,2.7,44.3
+"Carroll Gardens-Columbia Street-Red Hook",1970,486.6,42590.5,,,,,15.4
+"Carroll Gardens-Columbia Street-Red Hook",1980,,35973.9,,,,,
+"Carroll Gardens-Columbia Street-Red Hook",1990,,64967.7,,,,,
+"Carroll Gardens-Columbia Street-Red Hook",2000,1122.1,74558.5,22.9,15.4,54.6,4.3,14.1
+"Carroll Gardens-Columbia Street-Red Hook",2010,1642.2,88370.8,21.6,11.5,58.7,6,17.7
+"Carroll Gardens-Columbia Street-Red Hook",2020,1966.7,122226,15.7,13.2,59.7,6.7,16.6
+"Central Harlem North-Polo Grounds",1970,504.1,32777.9,,,,,4.7
+"Central Harlem North-Polo Grounds",1980,,21831.2,,,,,
+"Central Harlem North-Polo Grounds",1990,,28057.1,,,,,
+"Central Harlem North-Polo Grounds",2000,634.6,28755.5,15.5,81.7,1.2,0.8,14.9
+"Central Harlem North-Polo Grounds",2010,803.2,37489.3,22.7,63.8,7.6,2.9,21.2
+"Central Harlem North-Polo Grounds",2020,1039.8,49412.7,26.1,58.8,10,2.3,23
+"Central Harlem South",1970,469.1,28340.4,,,,,6.6
+"Central Harlem South",1980,,17551.7,,,,,
+"Central Harlem South",1990,,27661.3,,,,,
+"Central Harlem South",2000,633.6,31653.1,19.2,75.1,3.6,1.4,23.1
+"Central Harlem South",2010,910.3,48667.8,18.8,56.6,17.8,3.9,22.2
+"Central Harlem South",2020,1196.9,61813.9,20.3,48.1,22.2,6,24.2
+"Charleston-Richmond Valley-Tottenville",2000,980.3,98056.5,7.2,3.4,86.3,2.5,11
+"Charleston-Richmond Valley-Tottenville",2010,1248.2,96598.3,12.3,3,78.7,4.3,13
+"Charleston-Richmond Valley-Tottenville",2020,1201.8,99145.5,10.2,0.4,85.2,3.4,14.1
+"Chinatown",1970,413.5,32217.1,,,,,36.4
+"Chinatown",1980,,29902.5,,,,,
+"Chinatown",1990,,37559.7,,,,,
+"Chinatown",2000,716.3,33477.2,14.4,4.7,10.5,69.7,62.6
+"Chinatown",2010,979,39458.6,12.7,3.9,15.9,64.5,55.5
+"Chinatown",2020,1111.3,41575,13.3,6.4,18.3,57.5,50.9
+"Claremont-Bathgate",2000,562.6,19624.9,52.8,45,1.2,0.4,18.3
+"Claremont-Bathgate",2010,715.6,24654.5,55.7,42.1,0.9,0.1,25.6
+"Claremont-Bathgate",2020,811.3,26167.9,55.8,41.7,1.3,0.1,25.5
+"Clinton",1970,560,39792.9,,,,,25
+"Clinton",1980,,32259.4,,,,,
+"Clinton",1990,,53608,,,,,
+"Clinton",2000,1305.5,68900.9,22.8,8.4,56.8,9.8,27.9
+"Clinton",2010,1751.3,75840.4,20.2,6,57.9,13.6,28.6
+"Clinton",2020,1836.4,88989.7,21.3,5.7,50.8,18.5,32.8
+"Clinton Hill",1970,618.3,37118.8,,,,,10.3
+"Clinton Hill",1980,,30611.3,,,,,
+"Clinton Hill",1990,,49858.3,,,,,
+"Clinton Hill",2000,951.6,55764.6,15.9,64,15,3.9,21.1
+"Clinton Hill",2010,1391.7,67322.3,16.3,39.3,35.6,5.2,19.6
+"Clinton Hill",2020,1800.9,90504.9,11.6,30,48,6.3,18.3
+"Co-op City",2000,914.7,59157.5,23.4,59.9,15,1,18.2
+"Co-op City",2010,941.1,51482.6,28.3,60.9,8.7,1.2,23
+"Co-op City",2020,1072.6,55651.1,28.2,61.3,5.4,2.3,29.4
+"College Point",1970,719.8,66138.7,,,,,16.7
+"College Point",1980,,55425.8,,,,,
+"College Point",1990,,77645.6,,,,,
+"College Point",2000,1135.2,71553.9,24.7,1.7,53.9,17.4,35.5
+"College Point",2010,1429.1,72189.9,36.3,2.3,32.4,26.8,44.4
+"College Point",2020,1605.3,61872.1,40.5,2.6,22.4,32.1,47.7
+"Corona",1970,1043.4,66021.5,,,,,28.7
+"Corona",1980,,44532.5,,,,,
+"Corona",1990,,54007.1,,,,,
+"Corona",2000,1076.5,51646.6,51.8,20.3,12.5,13.6,57.9
+"Corona",2010,1340.8,52260.6,60.2,14.9,9.5,14.8,59.1
+"Corona",2020,1443.4,51683.7,66.3,11,6.1,15,57.6
+"Crotona Park East",2000,569.7,27552.6,63.8,34,1.1,0.5,24
+"Crotona Park East",2010,774.2,26914.1,71.7,24.7,1.2,0.6,34.9
+"Crotona Park East",2020,822.4,26998.6,65.2,32.5,0.7,0.9,33.9
+"Crown Heights North",1970,577.8,37314.4,,,,,16.7
+"Crown Heights North",1980,,28162.4,,,,,
+"Crown Heights North",1990,,37725.5,,,,,
+"Crown Heights North",2000,749.1,36769.8,9.1,85.3,3.4,1.2,31.8
+"Crown Heights North",2010,1028.7,41096.2,11.6,73.6,10.8,2.2,33.6
+"Crown Heights North",2020,1226.2,51917.8,13.3,61.4,19,3.2,28.5
+"Crown Heights South",1970,665.4,48109.9,,,,,29.3
+"Crown Heights South",1980,,37675.7,,,,,
+"Crown Heights South",1990,,48464.2,,,,,
+"Crown Heights South",2000,884.8,45252.1,7.9,72.9,16.7,0.5,42.2
+"Crown Heights South",2010,1065.7,43643,7.6,63.5,26,1.4,36.7
+"Crown Heights South",2020,1309.3,55736.2,7.1,54.4,34.4,1.1,36.1
+"Cypress Hills-City Line",1970,612,55462.6,,,,,14.2
+"Cypress Hills-City Line",1980,,36655.4,,,,,
+"Cypress Hills-City Line",1990,,50104.3,,,,,
+"Cypress Hills-City Line",2000,992,46302.1,59.9,21,4.8,9.9,43.9
+"Cypress Hills-City Line",2010,1289.8,45993.3,61.1,23.9,5.7,7.3,45
+"Cypress Hills-City Line",2020,1331.4,54855.1,59.5,24.4,3.7,9.4,43.5
+"DUMBO-Vinegar Hill-Downtown Brooklyn-Boerum Hill",1970,551.4,35991.7,,,,,8.3
+"DUMBO-Vinegar Hill-Downtown Brooklyn-Boerum Hill",1980,,36376.4,,,,,
+"DUMBO-Vinegar Hill-Downtown Brooklyn-Boerum Hill",1990,,51078.2,,,,,
+"DUMBO-Vinegar Hill-Downtown Brooklyn-Boerum Hill",2000,893.7,54593,29.2,33.3,30,5.4,15.7
+"DUMBO-Vinegar Hill-Downtown Brooklyn-Boerum Hill",2010,1462.5,90620.5,23.8,21.8,43.2,8.5,17.5
+"DUMBO-Vinegar Hill-Downtown Brooklyn-Boerum Hill",2020,2088.5,112026.4,18.4,19.6,45.2,12.3,20.6
+"Douglas Manor-Douglaston-Little Neck",1970,1139.1,96665.7,,,,,9
+"Douglas Manor-Douglaston-Little Neck",1980,,83021.2,,,,,
+"Douglas Manor-Douglaston-Little Neck",1990,,107656.4,,,,,
+"Douglas Manor-Douglaston-Little Neck",2000,1294.6,96078.1,7,0.9,67.4,23.8,32.2
+"Douglas Manor-Douglaston-Little Neck",2010,1755.4,101892,11,2.6,49.4,36.7,38.3
+"Douglas Manor-Douglaston-Little Neck",2020,1874.3,100321.4,11.1,2.6,44.2,39.5,38
+"Dyker Heights",1970,631,64271,,,,,18.3
+"Dyker Heights",1980,,53853.7,,,,,
+"Dyker Heights",1990,,64683.8,,,,,
+"Dyker Heights",2000,1000.2,64372.5,8.2,0.4,69.4,19.3,35.6
+"Dyker Heights",2010,1249.8,62872.9,9.3,0.5,52.4,37,43.7
+"Dyker Heights",2020,1390.6,67359,14.6,1.2,41.6,41.1,47.4
+"East Concourse-Concourse Village",2000,765.3,30573.8,50.9,45.3,1.6,1.2,32.2
+"East Concourse-Concourse Village",2010,969.2,32351.7,57.2,38.4,1.8,1,37.3
+"East Concourse-Concourse Village",2020,1055.9,33899.3,62.3,31.9,2.5,1.2,42.1
+"East Elmhurst",1970,769.8,53625.8,,,,,14.8
+"East Elmhurst",1980,,45498.1,,,,,
+"East Elmhurst",1990,,61679.4,,,,,
+"East Elmhurst",2000,1079.2,60868.2,41.6,50.3,3.8,3,41.3
+"East Elmhurst",2010,1416.1,62165.4,63.9,25.6,3.3,5.8,53.6
+"East Elmhurst",2020,1436.1,55518.5,60.4,22.1,5.5,10.4,51.2
+"East Flatbush-Farragut",1970,723.6,63101.4,,,,,21.4
+"East Flatbush-Farragut",1980,,56418.3,,,,,
+"East Flatbush-Farragut",1990,,77967.1,,,,,
+"East Flatbush-Farragut",2000,967.3,62978,4.8,91.2,1.9,1.2,54.6
+"East Flatbush-Farragut",2010,1142.9,63626.8,6.2,88.9,2,1,52.2
+"East Flatbush-Farragut",2020,1317.8,60804,7,87.6,2.1,1.6,53
+"East Flushing",1970,796.4,68155.8,,,,,21.1
+"East Flushing",1980,,63118.9,,,,,
+"East Flushing",1990,,78732,,,,,
+"East Flushing",2000,1192.5,65287.7,19.1,2.2,33.4,43.3,57.2
+"East Flushing",2010,1417.4,66402.3,15.5,1.5,21.3,58.5,62.7
+"East Flushing",2020,1431.6,55022.2,17.9,1.3,14.5,64.6,63.9
+"East Harlem North",1970,492.1,32265.4,,,,,5.8
+"East Harlem North",1980,,19527.3,,,,,
+"East Harlem North",1990,,24516.5,,,,,
+"East Harlem North",2000,557,24633.7,53.4,41.7,3.1,1,20.1
+"East Harlem North",2010,732,30657.2,51.7,34.8,8.4,3.7,23.8
+"East Harlem North",2020,828.3,31435.6,47.5,38.1,8.5,3.9,22
+"East Harlem South",1970,470.9,34050.6,,,,,9.5
+"East Harlem South",1980,,29838.2,,,,,
+"East Harlem South",1990,,38430.7,,,,,
+"East Harlem South",2000,714.3,38450.8,53.3,29.2,11.4,4.8,22.8
+"East Harlem South",2010,1001.1,42883.2,44,25.1,18.5,9.9,27.8
+"East Harlem South",2020,1042.5,44709.3,43.3,24.3,19.3,11,23
+"East New York",1970,649.6,42458.4,,,,,12.1
+"East New York",1980,,30182.9,,,,,
+"East New York",1990,,40347.6,,,,,
+"East New York",2000,789,38171.2,30.5,64.3,2,2,28.2
+"East New York",2010,1020.6,37406.2,28.1,66.9,1.7,2.1,29.5
+"East New York",2020,1123.8,40323.9,28.9,64.8,2.1,2.4,31.8
+"East New York (Pennsylvania Ave)",1970,555.1,31380.5,,,,,12.4
+"East New York (Pennsylvania Ave)",1980,,24406.4,,,,,
+"East New York (Pennsylvania Ave)",1990,,36350.8,,,,,
+"East New York (Pennsylvania Ave)",2000,723.4,31176.9,29.2,68.6,0.8,0.6,28.4
+"East New York (Pennsylvania Ave)",2010,973.2,34013.8,29.2,67.5,1.5,0.8,33.4
+"East New York (Pennsylvania Ave)",2020,1078.9,37181.8,22.2,71.7,2.4,1.3,34.3
+"East Tremont",2000,609.1,24974.4,64.9,32.3,1.5,0.6,19.2
+"East Tremont",2010,853,23196.6,69.3,26.9,2.2,0.8,29.8
+"East Tremont",2020,902.7,25463.6,68.7,28.7,1.4,0.8,30.1
+"East Village",1970,465,33716.4,,,,,24.9
+"East Village",1980,,31036.7,,,,,
+"East Village",1990,,54472.7,,,,,
+"East Village",2000,1218.2,63830.1,12.7,6.1,65.2,14.1,28.5
+"East Village",2010,1757.1,84299.2,11.9,5.6,65.4,14.6,23.7
+"East Village",2020,1947.5,85728.2,13.5,6.7,63.4,14,23.4
+"East Williamsburg",1970,440.2,42858.9,,,,,12.5
+"East Williamsburg",1980,,30831.6,,,,,
+"East Williamsburg",1990,,39822.6,,,,,
+"East Williamsburg",2000,751.3,40496.4,45.1,11.9,31.7,9.8,28.3
+"East Williamsburg",2010,1265.2,54025.4,33,8.8,45.2,11.8,25.8
+"East Williamsburg",2020,1632.7,75007.9,30.8,7.4,44.1,15.1,27.5
+"Eastchester-Edenwald-Baychester",2000,991,59523.3,19.7,74.8,4.2,0.7,34
+"Eastchester-Edenwald-Baychester",2010,1147.4,53957.5,24.7,70.1,2.6,1,37.4
+"Eastchester-Edenwald-Baychester",2020,1192.2,59077.9,27.4,65.3,2.9,2.8,38.3
+"Elmhurst",1970,923.9,61611.8,,,,,40
+"Elmhurst",1980,,49334,,,,,
+"Elmhurst",1990,,61647.3,,,,,
+"Elmhurst",2000,1079.6,55868.2,48.3,1.8,9.7,38.9,72.8
+"Elmhurst",2010,1334.2,51068,45,1.1,6.6,45.8,70.4
+"Elmhurst",2020,1480.2,54371.7,44.8,1.6,5.8,45.8,67.2
+"Elmhurst-Maspeth",1970,894.4,62809,,,,,29.6
+"Elmhurst-Maspeth",1980,,58674.1,,,,,
+"Elmhurst-Maspeth",1990,,68136,,,,,
+"Elmhurst-Maspeth",2000,1165.7,54698.2,28.4,1.3,20.1,48.3,67.5
+"Elmhurst-Maspeth",2010,1459,57038.6,26.1,0.5,15.6,56.9,67.8
+"Elmhurst-Maspeth",2020,1610.3,63515.5,28.1,1.1,11.8,57.4,65.6
+"Erasmus",1970,599.6,49209.2,,,,,20.4
+"Erasmus",1980,,35053.8,,,,,
+"Erasmus",1990,,54870.5,,,,,
+"Erasmus",2000,920.9,47046.8,7.3,88.6,1.2,2,57.6
+"Erasmus",2010,1096.8,44808.9,9.9,84.3,1,2.9,56.1
+"Erasmus",2020,1290.6,60975.3,8.2,81.2,6.4,1.9,47.2
+"Far Rockaway-Bayswater",1970,849.8,58672.7,,,,,16.4
+"Far Rockaway-Bayswater",1980,,36553.9,,,,,
+"Far Rockaway-Bayswater",1990,,50709.6,,,,,
+"Far Rockaway-Bayswater",2000,902.3,44387.1,23.2,49.3,23.5,2.1,33.8
+"Far Rockaway-Bayswater",2010,1077,48741.2,25.1,43.6,26.7,1.9,34.1
+"Far Rockaway-Bayswater",2020,1250.6,54830.8,26.3,43.2,25.9,3.1,30.3
+"Flatbush",1970,703.9,60034.3,,,,,19.9
+"Flatbush",1980,,40022,,,,,
+"Flatbush",1990,,58206.4,,,,,
+"Flatbush",2000,954.3,46613.9,16.4,56.3,17.4,8.2,52.7
+"Flatbush",2010,1166.1,51121.9,19.1,48.3,21.6,8.4,48.4
+"Flatbush",2020,1333.6,62241.8,19.1,43.9,24.7,9.3,42.3
+"Flatlands",1970,844.2,72412.3,,,,,13.4
+"Flatlands",1980,,59233.5,,,,,
+"Flatlands",1990,,80274.6,,,,,
+"Flatlands",2000,1036,72433.7,8,62.4,25.2,3.2,40.1
+"Flatlands",2010,1207.5,72047.7,7.9,70.1,17.4,2.7,43.1
+"Flatlands",2020,1382.2,82547.3,9.9,67.5,15.4,5.1,43.4
+"Flushing",1970,934,70325.2,,,,,25.3
+"Flushing",1980,,49200.3,,,,,
+"Flushing",1990,,53021.1,,,,,
+"Flushing",2000,1059.4,50025.3,20.9,6.8,16.8,54.1,66.4
+"Flushing",2010,1242.9,46892.6,15.8,3.8,9.5,66.7,69.7
+"Flushing",2020,1391.3,39217.5,14.5,3.5,7.1,72.8,70.4
+"Fordham South",2000,802.6,27916.7,65.7,30.3,1.6,1.2,33.1
+"Fordham South",2010,1010.2,27099.2,68.6,28.4,1.5,0.6,36.3
+"Fordham South",2020,1088.5,28796.4,72.3,24.2,0.7,0.6,43.4
+"Forest Hills",1970,1080.8,76850.4,,,,,28.2
+"Forest Hills",1980,,64005.7,,,,,
+"Forest Hills",1990,,80082.3,,,,,
+"Forest Hills",2000,1254.7,75505.6,10.5,2.6,65,20.2,49.4
+"Forest Hills",2010,1497.2,79832.4,12.3,2.6,58.5,24.4,47.7
+"Forest Hills",2020,1671.1,86660.4,14.9,2.3,50.1,28,46.9
+"Fort Greene",1970,541.8,29886,,,,,9.3
+"Fort Greene",1980,,27739.9,,,,,
+"Fort Greene",1990,,53488.7,,,,,
+"Fort Greene",2000,836,47480,21.6,58.8,14.2,4.2,15.3
+"Fort Greene",2010,1315,66120.3,18.9,41.8,26.6,8.4,22.5
+"Fort Greene",2020,1631.3,82510.5,15.6,36.6,31.9,10.2,21.9
+"Fresh Meadows-Utopia",1970,1157.5,96896,,,,,13.6
+"Fresh Meadows-Utopia",1980,,80137.7,,,,,
+"Fresh Meadows-Utopia",1990,,96358.9,,,,,
+"Fresh Meadows-Utopia",2000,1405.7,92314.9,8.2,13.4,45.7,31.7,37.7
+"Fresh Meadows-Utopia",2010,1686.4,74498.6,13.2,3.8,30.1,50.3,52.9
+"Fresh Meadows-Utopia",2020,1753.8,82271.6,13.8,5.7,28,47.3,50.1
+"Ft. Totten-Bay Terrace-Clearview",1970,1419,102383.9,,,,,11.1
+"Ft. Totten-Bay Terrace-Clearview",1980,,80607.4,,,,,
+"Ft. Totten-Bay Terrace-Clearview",1990,,96902.5,,,,,
+"Ft. Totten-Bay Terrace-Clearview",2000,1470.9,85149.4,5.7,1.2,76.9,15.5,24.1
+"Ft. Totten-Bay Terrace-Clearview",2010,1620.5,81082.2,9.3,0.6,63.7,25,29.3
+"Ft. Totten-Bay Terrace-Clearview",2020,1814.9,87852.8,13.6,0.9,52.7,30.9,31.8
+"Georgetown-Marine Park-Bergen Beach-Mill Basin",1970,880.9,83902,,,,,10.8
+"Georgetown-Marine Park-Bergen Beach-Mill Basin",1980,,68260.4,,,,,
+"Georgetown-Marine Park-Bergen Beach-Mill Basin",1990,,89216.2,,,,,
+"Georgetown-Marine Park-Bergen Beach-Mill Basin",2000,1151.1,89977.6,5.8,3.6,85.7,4.2,21.6
+"Georgetown-Marine Park-Bergen Beach-Mill Basin",2010,1308,86771,8.6,11.6,73.1,5.2,25.7
+"Georgetown-Marine Park-Bergen Beach-Mill Basin",2020,1541.3,97069.2,10,12,67.1,9.4,28.2
+"Glen Oaks-Floral Park-New Hyde Park",1970,973.3,82867.8,,,,,11.2
+"Glen Oaks-Floral Park-New Hyde Park",1980,,73359.8,,,,,
+"Glen Oaks-Floral Park-New Hyde Park",1990,,87830.8,,,,,
+"Glen Oaks-Floral Park-New Hyde Park",2000,1190.2,84086.8,7.1,3.5,61.5,26.4,29.3
+"Glen Oaks-Floral Park-New Hyde Park",2010,1523.9,85166.9,9,3,51.1,32,33.3
+"Glen Oaks-Floral Park-New Hyde Park",2020,1696.6,94266.9,9.7,4.9,39.2,42.2,39.1
+"Glendale",1970,656.5,64433.6,,,,,17.7
+"Glendale",1980,,54835.8,,,,,
+"Glendale",1990,,67322.7,,,,,
+"Glendale",2000,1033.5,67432.6,20.3,1.1,74.8,2.5,25.4
+"Glendale",2010,1376.6,64517.8,35.2,0.9,59.8,3,29.3
+"Glendale",2020,1502,82506.7,39.3,1.7,54.1,3.6,32.5
+"Gramercy",1970,1066.9,60471,,,,,16.5
+"Gramercy",1980,,59242.9,,,,,
+"Gramercy",1990,,84482.3,,,,,
+"Gramercy",2000,1598,93983.6,7,4.4,76,11.6,20.7
+"Gramercy",2010,2091,109345.3,6.5,2.7,77.3,11,18.3
+"Gramercy",2020,2501.1,129931.4,7.5,4.2,69.7,16.9,16
+"Grasmere-Arrochar-Ft. Wadsworth",2000,861.9,62444.7,14.7,4.9,71.2,7.5,21.4
+"Grasmere-Arrochar-Ft. Wadsworth",2010,972.5,78228.4,11.9,4.9,71.5,10.8,31.9
+"Grasmere-Arrochar-Ft. Wadsworth",2020,1144,79622.9,13.4,7.5,62,14.8,33.9
+"Gravesend",1970,751.5,62122.5,,,,,19
+"Gravesend",1980,,46594.6,,,,,
+"Gravesend",1990,,50251.6,,,,,
+"Gravesend",2000,839.5,41726.5,13.2,9.3,60.3,15.5,41
+"Gravesend",2010,902.3,41955,15.4,7.7,52.6,23.7,46.3
+"Gravesend",2020,1095.3,53431.3,16.8,8.2,43.7,27.4,47.3
+"Great Kills",2000,1032,93978.6,5.4,0.4,91,2.8,11.5
+"Great Kills",2010,1308.2,101486.2,7.3,0.1,87.8,3.8,13.6
+"Great Kills",2020,1481.2,101759.7,9,0.9,84.1,5.1,17.8
+"Greenpoint",1970,425.4,49777.7,,,,,17.7
+"Greenpoint",1980,,35682.3,,,,,
+"Greenpoint",1990,,58342.2,,,,,
+"Greenpoint",2000,915.7,50996.4,19.2,1.4,72.1,4.4,52.5
+"Greenpoint",2010,1428.4,70965.3,15,0.8,76.3,5,36.3
+"Greenpoint",2020,1975,97313.3,15.6,2.6,73.9,4.3,26.5
+"Grymes Hill-Clifton-Fox Hills",2000,718.5,63278.4,18.3,38,34.8,7.5,30.1
+"Grymes Hill-Clifton-Fox Hills",2010,940.2,56532.4,26.6,32.3,25.9,13.3,29.6
+"Grymes Hill-Clifton-Fox Hills",2020,976.7,54280.5,24.5,35.4,27.2,12.1,33.5
+"Hamilton Heights",1970,556.5,36128.7,,,,,16.2
+"Hamilton Heights",1980,,26853.7,,,,,
+"Hamilton Heights",1990,,38741.2,,,,,
+"Hamilton Heights",2000,772.4,36827.7,51.4,43.1,3.2,1.3,41.9
+"Hamilton Heights",2010,1019.6,42936.6,49.5,33.5,12.6,1.5,36
+"Hamilton Heights",2020,1295,55618.4,47.7,26,19.3,3.6,36.4
+"Hammels-Arverne-Edgemere",1970,651,55344.7,,,,,11.6
+"Hammels-Arverne-Edgemere",1980,,32720.7,,,,,
+"Hammels-Arverne-Edgemere",1990,,43884.8,,,,,
+"Hammels-Arverne-Edgemere",2000,740.4,42589.3,17.9,60.9,17.8,1.7,21.2
+"Hammels-Arverne-Edgemere",2010,902.2,47070,25.7,55.2,13.7,2.7,24.4
+"Hammels-Arverne-Edgemere",2020,1005,50177.9,27.6,47.7,16.1,4.7,30.9
+"Highbridge",2000,760.8,30997.4,59.4,38.1,1.1,0.6,32.4
+"Highbridge",2010,896.1,27839.4,63.1,35.1,0.6,0.4,38.9
+"Highbridge",2020,1019.1,31228.7,66.4,30.2,1.9,0.6,40.6
+"Hollis",1970,746.1,61858.5,,,,,10.6
+"Hollis",1980,,59753.6,,,,,
+"Hollis",1990,,84690.5,,,,,
+"Hollis",2000,1037.1,73055.6,9.9,74.3,3.1,9,39.3
+"Hollis",2010,1190.7,68754.1,12.2,62.6,3.4,13.3,46.3
+"Hollis",2020,1324.6,75862,9.7,63.4,2.3,15.3,46.2
+"Homecrest",1970,794.6,64182,,,,,20.5
+"Homecrest",1980,,44024.7,,,,,
+"Homecrest",1990,,59031.7,,,,,
+"Homecrest",2000,1019.8,52553.7,6,0.8,81.6,10.1,48.9
+"Homecrest",2010,1158.7,51339.8,6.9,1.2,79.9,10.3,43.2
+"Homecrest",2020,1417.1,59570.5,11.3,2.2,74.1,9.2,45.9
+"Hudson Yards-Chelsea-Flatiron-Union Square",1970,720.1,45715.9,,,,,20.4
+"Hudson Yards-Chelsea-Flatiron-Union Square",1980,,42506.9,,,,,
+"Hudson Yards-Chelsea-Flatiron-Union Square",1990,,68492.3,,,,,
+"Hudson Yards-Chelsea-Flatiron-Union Square",2000,1390.5,84043.7,16.9,7.5,65.8,8.6,21.2
+"Hudson Yards-Chelsea-Flatiron-Union Square",2010,1844.9,109258,15.4,5.2,64.2,11.8,22.3
+"Hudson Yards-Chelsea-Flatiron-Union Square",2020,2205.2,132951.5,14.2,5,63.3,14.7,27.4
+"Hunters Point-Sunnyside-West Maspeth",1970,608.3,52718.3,,,,,30.5
+"Hunters Point-Sunnyside-West Maspeth",1980,,41462,,,,,
+"Hunters Point-Sunnyside-West Maspeth",1990,,57896.6,,,,,
+"Hunters Point-Sunnyside-West Maspeth",2000,1037.3,57190.4,38.5,3,34.1,22.1,57.6
+"Hunters Point-Sunnyside-West Maspeth",2010,1420,67555.7,35,1.8,35.7,25.3,52.6
+"Hunters Point-Sunnyside-West Maspeth",2020,1904,87674.6,30.2,2.3,38.2,26.1,45.6
+"Hunts Point",2000,556.3,22921.1,75.2,22.5,1.2,0.5,25.4
+"Hunts Point",2010,790.3,24194.4,75.2,21.5,1.1,0.5,26.4
+"Hunts Point",2020,874.2,26682.2,70.4,26.4,1.9,0.4,33.6
+"Jackson Heights",1970,825.7,64192.1,,,,,31.7
+"Jackson Heights",1980,,52270.3,,,,,
+"Jackson Heights",1990,,66372.3,,,,,
+"Jackson Heights",2000,1099.8,60942.3,54.2,2.9,20.8,20.2,64.1
+"Jackson Heights",2010,1298.4,55422.1,54.2,2,16.7,24.1,61.8
+"Jackson Heights",2020,1455.4,60892.1,55.4,2.7,16.3,23.6,59.2
+"Jamaica",1970,800.4,51298.8,,,,,29.4
+"Jamaica",1980,,38487.7,,,,,
+"Jamaica",1990,,56962.8,,,,,
+"Jamaica",2000,984.7,50849.2,38.4,31.8,4.9,17.3,57.8
+"Jamaica",2010,1217.4,45289.9,37.2,20.3,2.8,30.2,60.7
+"Jamaica",2020,1343.2,55168.3,35.6,16.5,3.1,35.2,61.9
+"Jamaica Estates-Holliswood",1970,951,91362.2,,,,,16.4
+"Jamaica Estates-Holliswood",1980,,74597.8,,,,,
+"Jamaica Estates-Holliswood",1990,,89060.8,,,,,
+"Jamaica Estates-Holliswood",2000,1315.6,83897,14.7,30.2,29,22.6,45.1
+"Jamaica Estates-Holliswood",2010,1334.1,85618.4,15.3,25.8,23.9,30.2,47.6
+"Jamaica Estates-Holliswood",2020,1832,85288.7,13.7,25.6,22.7,34.3,53
+"Kensington-Ocean Parkway",1970,717.9,63195.1,,,,,21.8
+"Kensington-Ocean Parkway",1980,,40752.8,,,,,
+"Kensington-Ocean Parkway",1990,,56905.6,,,,,
+"Kensington-Ocean Parkway",2000,990.5,45095.8,17,10.6,48.2,20.2,55
+"Kensington-Ocean Parkway",2010,1258,48327.9,13.9,7.7,51.2,24.4,47.8
+"Kensington-Ocean Parkway",2020,1504.2,64888.8,16.5,5.6,47.8,24.8,40.1
+"Kew Gardens",1970,911.4,63816.4,,,,,26.3
+"Kew Gardens",1980,,55577.5,,,,,
+"Kew Gardens",1990,,71427.5,,,,,
+"Kew Gardens",2000,1130.8,68558.9,21.5,7,53.6,14.7,49.6
+"Kew Gardens",2010,1338,67738.6,28,7.4,47.5,14.9,42.6
+"Kew Gardens",2020,1532.7,72173.6,26.7,7.2,46.5,15.7,41
+"Kew Gardens Hills",1970,1040.9,75267.9,,,,,22.4
+"Kew Gardens Hills",1980,,60086.5,,,,,
+"Kew Gardens Hills",1990,,76538,,,,,
+"Kew Gardens Hills",2000,1107.6,71808.3,14.8,11.2,52,18.5,41.8
+"Kew Gardens Hills",2010,1300.2,66693.7,12.5,8.4,53,23.1,37.9
+"Kew Gardens Hills",2020,1453,71539.6,14.8,7.5,49.8,23.7,39
+"Kingsbridge Heights",2000,877.9,36067.1,63.1,23.6,6.8,5.5,37.9
+"Kingsbridge Heights",2010,992.9,33981.3,68.5,20.4,2.8,6.5,44.5
+"Kingsbridge Heights",2020,1109.9,37456,77.8,14.1,3.4,1.7,47
+"Laurelton",1970,793.5,78141.9,,,,,11.7
+"Laurelton",1980,,70237.5,,,,,
+"Laurelton",1990,,103264,,,,,
+"Laurelton",2000,1115.7,88850.1,4.3,92.3,2.1,0.7,33.7
+"Laurelton",2010,1316.9,88115,3.7,91.7,1.6,0.4,36
+"Laurelton",2020,1469.8,96142,7,87.7,1.6,1,38.6
+"Lenox Hill-Roosevelt Island",1970,1244.8,62347.9,,,,,20.9
+"Lenox Hill-Roosevelt Island",1980,,68442.7,,,,,
+"Lenox Hill-Roosevelt Island",1990,,93635,,,,,
+"Lenox Hill-Roosevelt Island",2000,1774.5,99424.3,6.3,5.1,78.9,8.8,23.6
+"Lenox Hill-Roosevelt Island",2010,2032.6,109670,7.1,4.4,75.5,10.8,25.8
+"Lenox Hill-Roosevelt Island",2020,2316.9,120432,11.4,3.2,68.7,14.2,27.5
+"Lincoln Square",1970,1112.9,56874.4,,,,,22
+"Lincoln Square",1980,,58201.6,,,,,
+"Lincoln Square",1990,,92854.7,,,,,
+"Lincoln Square",2000,1830.9,113350,8.5,5.9,76.4,8.4,21.7
+"Lincoln Square",2010,2100,127369.4,10.9,3.3,72.8,10.6,20.9
+"Lincoln Square",2020,2328.4,138942.9,10.8,4.9,68.2,13.2,24.3
+"Lindenwood-Howard Beach",1970,1007.6,84789.6,,,,,9.4
+"Lindenwood-Howard Beach",1980,,71061.3,,,,,
+"Lindenwood-Howard Beach",1990,,86785.9,,,,,
+"Lindenwood-Howard Beach",2000,1107.9,78394.9,9.8,1,85.4,3.1,14
+"Lindenwood-Howard Beach",2010,1341.4,79531.9,20.9,1.5,73.5,2,17
+"Lindenwood-Howard Beach",2020,1454,83884.8,21.8,2.1,69.5,4.1,18.1
+"Longwood",2000,592.4,27143.6,75.4,22.3,1.2,0.4,29.5
+"Longwood",2010,831.9,23831.5,71.8,23.7,1.6,1.3,28.8
+"Longwood",2020,919.9,28535.7,72.8,23.3,1.9,0.7,32
+"Lower East Side",1970,490.1,34124,,,,,15.5
+"Lower East Side",1980,,25098.7,,,,,
+"Lower East Side",1990,,33735,,,,,
+"Lower East Side",2000,644.3,33476,44,11.4,19.8,23.6,31.1
+"Lower East Side",2010,837.7,40387.4,38.8,8.9,23.9,25.8,30.9
+"Lower East Side",2020,807.5,39302.1,37.4,11.1,24.2,24.9,31
+"Madison",1970,744.7,69591,,,,,18.3
+"Madison",1980,,55819.8,,,,,
+"Madison",1990,,75228.5,,,,,
+"Madison",2000,1013,60784.2,5.6,1.2,75.9,15.8,48.9
+"Madison",2010,1200.8,62522.3,6.7,1,70.2,21.2,48.4
+"Madison",2020,1398.7,73325.7,9,2.6,61.7,23.3,48.8
+"Manhattanville",1970,511.3,36150.3,,,,,17.4
+"Manhattanville",1980,,23295.6,,,,,
+"Manhattanville",1990,,27348.4,,,,,
+"Manhattanville",2000,684,34173.3,64.3,31.5,2.1,1.4,40.5
+"Manhattanville",2010,844.6,30051.4,55.8,29,8.8,3.5,39.8
+"Manhattanville",2020,1024.8,39971,54.9,24.8,12.9,5.4,38.5
+"Marble Hill-Inwood",1970,586.2,51373.8,,,,,30.1
+"Marble Hill-Inwood",1980,,36784.3,,,,,
+"Marble Hill-Inwood",1990,,47951.4,,,,,
+"Marble Hill-Inwood",2000,848.2,41849.6,72.6,10.8,13.6,1.8,48.8
+"Marble Hill-Inwood",2010,1019.8,45757.9,75.2,7.7,13.7,1.3,47.6
+"Marble Hill-Inwood",2020,1204.5,51279.2,70.8,8.6,16.4,2.4,43.1
+"Mariner's Harbor-Arlington-Port Ivory-Graniteville",2000,924.1,65726,26,29,36.7,6.4,20
+"Mariner's Harbor-Arlington-Port Ivory-Graniteville",2010,1218.8,63247.5,38.5,27.5,23.2,7.9,25.4
+"Mariner's Harbor-Arlington-Port Ivory-Graniteville",2020,1236.6,71351.8,37.6,28.7,22.3,9.2,26.9
+"Maspeth",1970,664.2,66853.2,,,,,15.9
+"Maspeth",1980,,54971.7,,,,,
+"Maspeth",1990,,67721.5,,,,,
+"Maspeth",2000,1080.5,65509.9,17.9,0.6,72.1,7.5,32.8
+"Maspeth",2010,1337.2,63939.2,25.8,0.9,61.5,10.9,39.3
+"Maspeth",2020,1539.2,78819,31.6,1.4,52.4,12.5,40.3
+"Melrose South-Mott Haven North",2000,562.8,25888.3,69,27.7,1.7,0.8,24.3
+"Melrose South-Mott Haven North",2010,730.5,26039.4,69,26.9,2.3,0.5,31.2
+"Melrose South-Mott Haven North",2020,901.6,29494.8,66.8,29,2.1,0.9,29.7
+"Middle Village",1970,805.5,71670.5,,,,,16.5
+"Middle Village",1980,,61676.7,,,,,
+"Middle Village",1990,,73955,,,,,
+"Middle Village",2000,1171.1,76606.4,9.1,0.7,82.2,6.7,28.4
+"Middle Village",2010,1413,77469.4,16.8,1,74.8,6.8,31.7
+"Middle Village",2020,1635.1,83860.3,20.7,0.7,66.4,10.5,35.5
+"Midtown-Midtown South",1970,1190.3,60137.7,,,,,19.4
+"Midtown-Midtown South",1980,,44431.1,,,,,
+"Midtown-Midtown South",1990,,84105.5,,,,,
+"Midtown-Midtown South",2000,1995.8,99845.2,7.5,5.3,69.2,16.7,29.6
+"Midtown-Midtown South",2010,2162,132560.5,7.1,4.2,68.2,17.4,30.3
+"Midtown-Midtown South",2020,2854.5,143097.2,10,4.1,63,20,32.7
+"Midwood",1970,735.6,71666.2,,,,,19.2
+"Midwood",1980,,53769.6,,,,,
+"Midwood",1990,,69447.1,,,,,
+"Midwood",2000,988.7,57702.4,6,4.7,77.8,10.7,43
+"Midwood",2010,1221.5,56588,6.4,5,77.5,9.8,39.4
+"Midwood",2020,1323.4,64358.9,7.6,5.5,71.7,11.9,39.6
+"Morningside Heights",1970,684.2,34444,,,,,20.3
+"Morningside Heights",1980,,43743.7,,,,,
+"Morningside Heights",1990,,55093.2,,,,,
+"Morningside Heights",2000,1081.2,65140.1,24.5,17.4,44.7,12,26.2
+"Morningside Heights",2010,1465.6,64828.4,22.8,11.7,47.9,14.3,28.7
+"Morningside Heights",2020,1597.4,74257.2,24.2,12.4,45.2,14.8,29
+"Morrisania-Melrose",2000,643.9,27072,51.8,45.9,1,0.5,20.1
+"Morrisania-Melrose",2010,827.4,27824.4,60.8,35.6,1.1,0.6,29.3
+"Morrisania-Melrose",2020,958.5,29140,58.5,37.4,1.2,0.9,34.4
+"Mott Haven-Port Morris",2000,451.2,22219.3,72,25.9,1.1,0.4,20.1
+"Mott Haven-Port Morris",2010,650.3,23496.6,72.1,25.1,1.7,0.9,27.3
+"Mott Haven-Port Morris",2020,767.5,23804.6,68.4,27.6,2.7,0.5,28.3
+"Mount Hope",2000,828.9,34109.7,64.4,29.4,1.5,2.8,38.5
+"Mount Hope",2010,992.9,30755.5,68.8,26.5,1.3,2.2,44.4
+"Mount Hope",2020,1115.4,35721.6,68.1,27.1,1.4,1.7,46
+"Murray Hill",1970,935.1,77528.6,,,,,21.5
+"Murray Hill",1980,,65063.9,,,,,
+"Murray Hill",1990,,76269.9,,,,,
+"Murray Hill",2000,1207.3,67156.4,17.7,2.7,38,40.2,53.7
+"Murray Hill",2010,1428.7,66470.1,15.1,1.5,27.1,54.2,58.5
+"Murray Hill",2020,1581.2,56948.4,15.6,1.3,22.9,57.4,61.5
+"Murray Hill-Kips Bay",1970,1090.7,61157.7,,,,,19.5
+"Murray Hill-Kips Bay",1980,,66004.3,,,,,
+"Murray Hill-Kips Bay",1990,,87456.9,,,,,
+"Murray Hill-Kips Bay",2000,1803.6,93766.2,9.7,5.8,71.4,12.1,23.8
+"Murray Hill-Kips Bay",2010,2008,103748.8,10.1,4.3,69.7,13.8,22.1
+"Murray Hill-Kips Bay",2020,2342.2,113234.5,9.8,7.1,60.1,20.1,27.9
+"New Brighton-Silver Lake",2000,1018.4,87511.2,12.3,11,70.5,5.2,15.6
+"New Brighton-Silver Lake",2010,1321.7,81967.6,26.3,9.8,57.8,3.9,16.1
+"New Brighton-Silver Lake",2020,1279.9,86271.8,23.7,8.9,59.5,5.1,19.5
+"New Dorp-Midland Beach",2000,1048.2,84438.6,10.4,0.9,83.2,4.4,13.8
+"New Dorp-Midland Beach",2010,1194.1,83764.6,14.4,1.8,77.7,5.3,24.5
+"New Dorp-Midland Beach",2020,1427.4,83428.7,16.8,3.6,70.5,8.2,27.6
+"New Springville-Bloomfield-Travis",2000,1061.1,93661.8,9.3,3.9,73,12.8,18.5
+"New Springville-Bloomfield-Travis",2010,1209.8,87072.3,14.6,3.8,63.9,16.7,24.3
+"New Springville-Bloomfield-Travis",2020,1222.2,94759.5,14.9,3.5,59.9,19.3,26.8
+"North Corona",1970,666.1,44237.4,,,,,38.6
+"North Corona",1980,,35854.8,,,,,
+"North Corona",1990,,48524.1,,,,,
+"North Corona",2000,1078.9,54106.6,78.3,10.3,3,7.2,67
+"North Corona",2010,1398.7,53643.4,85.9,3.6,1.3,8.7,69.6
+"North Corona",2020,1592.2,61582.7,86.9,3.2,1.4,8.1,62.9
+"North Riverdale-Fieldston-Riverdale",2000,1177.3,90884.9,13,7.5,72.8,5.3,22.9
+"North Riverdale-Fieldston-Riverdale",2010,1447.9,89524.8,18.4,6.9,66.9,5.9,20.2
+"North Riverdale-Fieldston-Riverdale",2020,1602.8,98309.2,22.9,8.5,60.5,4.7,21.9
+"North Side-South Side",1970,438.1,32289.8,,,,,15.5
+"North Side-South Side",1980,,25840.9,,,,,
+"North Side-South Side",1990,,37311.9,,,,,
+"North Side-South Side",2000,782.3,39317.9,57,3.1,34.3,3,35
+"North Side-South Side",2010,1303.7,57040.1,37.3,3,52.9,4.6,24.1
+"North Side-South Side",2020,2179.8,100889.3,31.5,2.5,55.8,7,25.2
+"Norwood",2000,926.5,43254.3,52.7,19.8,15.6,9.7,35.2
+"Norwood",2010,1079.3,41508.9,56.1,19.5,12.3,8.7,39.3
+"Norwood",2020,1196,36704,63.4,14.6,8.9,10.6,41.6
+"Oakland Gardens",1970,1146.5,90047.7,,,,,12.5
+"Oakland Gardens",1980,,74924.7,,,,,
+"Oakland Gardens",1990,,93195.7,,,,,
+"Oakland Gardens",2000,1261.8,80849.5,7.5,2.5,57.3,31.8,36.3
+"Oakland Gardens",2010,1462.1,84173,7.5,1.6,44.7,43.6,42.6
+"Oakland Gardens",2020,1813,87595.7,12.4,4,36.7,44.1,42.9
+"Oakwood-Oakwood Beach",2000,964.5,84094.4,6.5,0.7,89,3.2,13.5
+"Oakwood-Oakwood Beach",2010,1369,86209.3,12.2,2.4,82.1,2.1,15
+"Oakwood-Oakwood Beach",2020,1341.1,80582.8,14.5,2,74.5,6.3,20.4
+"Ocean Hill",1970,560.4,31379.5,,,,,7.3
+"Ocean Hill",1980,,24847.6,,,,,
+"Ocean Hill",1990,,29356.3,,,,,
+"Ocean Hill",2000,714.4,30440.8,17.9,80,0.8,0.6,19.5
+"Ocean Hill",2010,1026.8,38476.2,19.3,76.2,1.8,0.6,26.4
+"Ocean Hill",2020,1120,43413.1,19.9,71.1,6.5,1.2,26.5
+"Ocean Parkway South",1970,786.5,66991.9,,,,,20.6
+"Ocean Parkway South",1980,,55152.1,,,,,
+"Ocean Parkway South",1990,,67275.3,,,,,
+"Ocean Parkway South",2000,1055.6,55714.6,5.2,0.6,87.3,5.6,33.9
+"Ocean Parkway South",2010,1308.6,57488.6,8.6,0.7,85.6,3.9,29.3
+"Ocean Parkway South",2020,1442.4,62232.7,6.2,1.6,83.9,4.6,27.7
+"Old Astoria",1970,593.5,51595.4,,,,,27.7
+"Old Astoria",1980,,39164.1,,,,,
+"Old Astoria",1990,,54117.5,,,,,
+"Old Astoria",2000,988.2,50246.6,34.2,11.7,33,16.2,50
+"Old Astoria",2010,1366.7,52007,31.6,9.4,39.9,16,45.9
+"Old Astoria",2020,1547.6,67707.8,29.6,9.3,41.3,16.4,40.2
+"Old Town-Dongan Hills-South Beach",2000,972.4,73647.7,10.3,2.7,81.1,4.8,16.1
+"Old Town-Dongan Hills-South Beach",2010,1122.7,72259.1,13.9,4,71.6,8.7,29.4
+"Old Town-Dongan Hills-South Beach",2020,1189.8,78091.7,17.6,4.2,65.5,10.1,30.5
+"Ozone Park",1970,738.9,67227.2,,,,,12
+"Ozone Park",1980,,57544,,,,,
+"Ozone Park",1990,,71301.1,,,,,
+"Ozone Park",2000,1068.9,65235.5,28.6,4,47.5,13.1,31.4
+"Ozone Park",2010,1289.1,71085.3,41.8,5.5,28.9,21.1,39.4
+"Ozone Park",2020,1495.2,79787.7,41.8,5.8,21.5,26,39.9
+"Park Slope-Gowanus",1970,536.6,43468.2,,,,,17.5
+"Park Slope-Gowanus",1980,,37862.1,,,,,
+"Park Slope-Gowanus",1990,,69596.1,,,,,
+"Park Slope-Gowanus",2000,1289.8,85429.1,24.8,10.4,56.7,6.1,19.2
+"Park Slope-Gowanus",2010,1933.1,110855.2,17.4,6.3,66.3,6.4,17.4
+"Park Slope-Gowanus",2020,2338.9,144421.2,14,5,67.2,8.2,16.4
+"Parkchester",2000,1009.3,50729.4,38.1,47.6,6.3,6.9,26.9
+"Parkchester",2010,1138.6,54783.2,35.4,46.1,3.7,12.3,31.3
+"Parkchester",2020,1241.7,55674.2,35.8,40.6,2.5,18.1,31.5
+"Pelham Bay-Country Club-City Island",2000,1026.2,66715.3,16.7,1.7,77.5,2.9,16.3
+"Pelham Bay-Country Club-City Island",2010,1265.9,62834.4,31.4,1.9,61.9,3.5,18.4
+"Pelham Bay-Country Club-City Island",2020,1389.5,76144.4,43.9,5.5,45.8,3.5,19.9
+"Pelham Parkway",2000,970.4,56645,29.9,8.8,48,11.1,34.3
+"Pelham Parkway",2010,1184.8,54426.7,36.6,9.1,37.3,14.9,38.8
+"Pelham Parkway",2020,1332.8,63315.3,43.9,13.4,29.2,11.3,29.9
+"Pomonok-Flushing Heights-Hillcrest",1970,730.5,75587.9,,,,,15.3
+"Pomonok-Flushing Heights-Hillcrest",1980,,66616.8,,,,,
+"Pomonok-Flushing Heights-Hillcrest",1990,,82961.3,,,,,
+"Pomonok-Flushing Heights-Hillcrest",2000,986.6,72227.7,15.8,12.1,44.2,26.3,37.3
+"Pomonok-Flushing Heights-Hillcrest",2010,1212.4,64867.4,20,10.7,33.9,32.2,41.4
+"Pomonok-Flushing Heights-Hillcrest",2020,1276.1,64515.8,24.9,11.5,28.2,31.9,38.9
+"Port Richmond",2000,972.5,72179.2,21.7,16.7,57.2,3.5,16.3
+"Port Richmond",2010,1224.7,68733.1,30.9,19.5,42.2,4.8,24.8
+"Port Richmond",2020,1291.3,71337.9,35.4,18.2,35.3,8.9,23.9
+"Prospect Heights",1970,590.3,38994.1,,,,,24.9
+"Prospect Heights",1980,,30635.1,,,,,
+"Prospect Heights",1990,,64434,,,,,
+"Prospect Heights",2000,1158.8,75123.6,13.5,51.8,28.2,5,24.7
+"Prospect Heights",2010,1680.8,90725.4,12.3,27.3,50,7,22.9
+"Prospect Heights",2020,1919.8,115664.1,11.3,20.8,53.4,7.3,19.6
+"Prospect Lefferts Gardens-Wingate",1970,649.3,49306.7,,,,,24.6
+"Prospect Lefferts Gardens-Wingate",1980,,39387.9,,,,,
+"Prospect Lefferts Gardens-Wingate",1990,,57520.8,,,,,
+"Prospect Lefferts Gardens-Wingate",2000,897,46226.6,8.4,85.9,3.7,1.2,51.5
+"Prospect Lefferts Gardens-Wingate",2010,1054.8,45514.3,10.1,75.5,10.3,2,47
+"Prospect Lefferts Gardens-Wingate",2020,1261.7,56957.1,9.9,66.4,18.1,2.4,42.4
+"Queens Village",1970,787.6,73770.4,,,,,11.1
+"Queens Village",1980,,65237.1,,,,,
+"Queens Village",1990,,88384.9,,,,,
+"Queens Village",2000,1104.8,83521.7,16.3,57.1,9.5,12.8,45
+"Queens Village",2010,1274.9,80267.4,18.8,49.8,5.6,18.4,51.2
+"Queens Village",2020,1369.8,83977.7,18.9,46.2,5.2,16.7,48.1
+"Queensboro Hill",1970,871.4,76735.6,,,,,19.5
+"Queensboro Hill",1980,,68097.7,,,,,
+"Queensboro Hill",1990,,78389.7,,,,,
+"Queensboro Hill",2000,1165.7,74320,14.7,1.1,33.3,49.6,53.5
+"Queensboro Hill",2010,1402.9,59745.1,14.6,1.5,17,63.7,61
+"Queensboro Hill",2020,1414.3,62106.6,15.9,1.6,12.4,68.9,63.3
+"Queensbridge-Ravenswood-Long Island City",1970,525.4,39224.7,,,,,18.5
+"Queensbridge-Ravenswood-Long Island City",1980,,33946.4,,,,,
+"Queensbridge-Ravenswood-Long Island City",1990,,42220.1,,,,,
+"Queensbridge-Ravenswood-Long Island City",2000,707.6,36381.7,38.2,31.6,13.6,13.4,38.2
+"Queensbridge-Ravenswood-Long Island City",2010,973.3,36101.4,43.8,22.5,18.1,13.2,36.8
+"Queensbridge-Ravenswood-Long Island City",2020,1160.9,46569.5,35.8,23.3,17.4,20.9,38.7
+"Rego Park",1970,1051,72419.8,,,,,33.4
+"Rego Park",1980,,58974,,,,,
+"Rego Park",1990,,69708.2,,,,,
+"Rego Park",2000,1145.3,65578.3,13.8,2.9,51.3,29.9,59.2
+"Rego Park",2010,1401.6,64024,17,2.5,44.9,32,55.1
+"Rego Park",2020,1581.9,70278.7,16.6,5.3,39,36.8,57.9
+"Richmond Hill",1970,677.9,62335,,,,,14.8
+"Richmond Hill",1980,,52160.8,,,,,
+"Richmond Hill",1990,,71067.8,,,,,
+"Richmond Hill",2000,1085.6,62404.1,34.3,13.2,17.9,23.2,54.5
+"Richmond Hill",2010,1341.2,66360.7,34.9,9.3,10.3,29.8,57.5
+"Richmond Hill",2020,1435.5,70882.8,37.4,8,10.2,30.8,57.3
+"Ridgewood",1970,511.9,53094.9,,,,,21.1
+"Ridgewood",1980,,38718.5,,,,,
+"Ridgewood",1990,,53087.8,,,,,
+"Ridgewood",2000,974.8,50013.9,46.1,1.8,41.7,8.2,46
+"Ridgewood",2010,1263.1,55343.3,51.1,1.6,38.6,7.8,44.6
+"Ridgewood",2020,1482.8,73244.7,48.1,1.7,41,7.6,42.6
+"Rikers Island",2010,,,33.9,56.3,6.7,2.1,15.9
+"Rikers Island",2020,,,35.1,52.5,8.8,2.6,16.1
+"Rosedale",1970,926.9,79416.5,,,,,8.3
+"Rosedale",1980,,70426,,,,,
+"Rosedale",1990,,92748.1,,,,,
+"Rosedale",2000,1268.9,89425,9.6,74.1,11.4,3.2,44.9
+"Rosedale",2010,1637.7,96605.9,6,84.3,4.2,3.9,43.5
+"Rosedale",2020,1550.9,91496.9,11.3,80.3,3.2,2.3,42.1
+"Rossville-Woodrow",2000,1026.7,103025.4,4.9,0.4,89.6,4.7,12.1
+"Rossville-Woodrow",2010,1179.5,97979.4,7.3,0.6,86,5.5,12.1
+"Rossville-Woodrow",2020,1196.3,108964.4,7.4,0.1,86.6,4.1,13.7
+"Rugby-Remsen Village",1970,663.1,53272,,,,,25.9
+"Rugby-Remsen Village",1980,,47592.5,,,,,
+"Rugby-Remsen Village",1990,,67747.8,,,,,
+"Rugby-Remsen Village",2000,979.7,50234.9,4.8,92.9,1,0.6,53.3
+"Rugby-Remsen Village",2010,1149.3,53898.7,4.7,91,1.2,1.7,51.2
+"Rugby-Remsen Village",2020,1219.3,54075.7,7.5,88.2,1.8,0.7,52.6
+"Schuylerville-Throgs Neck-Edgewater Park",2000,963.5,67426.8,27.5,6.3,62.6,2.2,13.3
+"Schuylerville-Throgs Neck-Edgewater Park",2010,1293.7,73214.1,39.6,8.5,46.9,2.4,16
+"Schuylerville-Throgs Neck-Edgewater Park",2020,1317.4,75564.9,50.9,9.2,34.7,3.7,17.1
+"Seagate-Coney Island",1970,590.9,32827.2,,,,,14.1
+"Seagate-Coney Island",1980,,25613.4,,,,,
+"Seagate-Coney Island",1990,,32571.7,,,,,
+"Seagate-Coney Island",2000,591.5,26833,25.8,40.2,26.3,5.8,27
+"Seagate-Coney Island",2010,740.5,34350.6,23.5,33.9,31.6,10.4,34.5
+"Seagate-Coney Island",2020,810.4,35092.2,25.8,29.8,31.3,11,37.9
+"Sheepshead Bay-Gerritsen Beach-Manhattan Beach",1970,825.5,69249.6,,,,,16.2
+"Sheepshead Bay-Gerritsen Beach-Manhattan Beach",1980,,57060.9,,,,,
+"Sheepshead Bay-Gerritsen Beach-Manhattan Beach",1990,,68532.7,,,,,
+"Sheepshead Bay-Gerritsen Beach-Manhattan Beach",2000,956.9,62798.1,6.8,6.3,71.9,13.6,39.7
+"Sheepshead Bay-Gerritsen Beach-Manhattan Beach",2010,1115.4,60949.7,7.8,6.9,68.3,16.1,44.7
+"Sheepshead Bay-Gerritsen Beach-Manhattan Beach",2020,1260.2,69409.4,9,6.4,61.8,19.9,51.1
+"SoHo-TriBeCa-Civic Center-Little Italy",1970,401.9,35690.1,,,,,35.9
+"SoHo-TriBeCa-Civic Center-Little Italy",1980,,44657.6,,,,,
+"SoHo-TriBeCa-Civic Center-Little Italy",1990,,83958.5,,,,,
+"SoHo-TriBeCa-Civic Center-Little Italy",2000,1430.9,90214.7,6.2,3.3,59.5,28.9,31.8
+"SoHo-TriBeCa-Civic Center-Little Italy",2010,1761.4,124033.7,5.5,2.1,65.8,23.3,26.9
+"SoHo-TriBeCa-Civic Center-Little Italy",2020,2236,159959.1,8,2.8,64.9,21.3,27.1
+"Soundview-Bruckner",2000,783.3,34482.1,63.9,25.6,3.1,5.3,30.7
+"Soundview-Bruckner",2010,995.4,35228.9,64.3,22.5,1.7,7.2,39.2
+"Soundview-Bruckner",2020,1066.9,36647.7,63.2,20.9,3,10,40.3
+"Soundview-Castle Hill-Clason Point-Harding Park",2000,691.1,40881.7,53.4,42,2.8,1,15.4
+"Soundview-Castle Hill-Clason Point-Harding Park",2010,875.5,45731.4,61.6,34,1.3,1.6,20.4
+"Soundview-Castle Hill-Clason Point-Harding Park",2020,945.8,42247.7,60.6,34.4,2.7,1.1,20.6
+"South Jamaica",1970,753.2,43002.7,,,,,4.9
+"South Jamaica",1980,,41005.6,,,,,
+"South Jamaica",1990,,55861.9,,,,,
+"South Jamaica",2000,853.4,49134.8,8,87.7,0.8,1.8,26.5
+"South Jamaica",2010,1109.2,53108.6,16.9,67.5,0.6,6.4,33.8
+"South Jamaica",2020,1225.5,62603.3,15.4,62.4,1.8,9.8,39.6
+"South Ozone Park",1970,748.2,61129.4,,,,,12.6
+"South Ozone Park",1980,,53747.2,,,,,
+"South Ozone Park",1990,,73521.6,,,,,
+"South Ozone Park",2000,1036,69520.9,22.5,33.4,11.6,21.1,50.6
+"South Ozone Park",2010,1349.5,67999.3,22.1,23.5,6.5,24.7,58.5
+"South Ozone Park",2020,1490.7,80709.4,22.1,20.8,5.2,32.6,55.8
+"Springfield Gardens North",1970,798.4,61530.5,,,,,13.6
+"Springfield Gardens North",1980,,56097.3,,,,,
+"Springfield Gardens North",1990,,72417.8,,,,,
+"Springfield Gardens North",2000,952.8,66373.5,3.8,93.3,1.7,0.5,24.7
+"Springfield Gardens North",2010,1203.1,60279,7.2,89.3,1.4,1.8,28.8
+"Springfield Gardens North",2020,1293.6,68982.4,6,90,0.9,1.8,29.7
+"Springfield Gardens South-Brookville",1970,873.2,72117.9,,,,,9.4
+"Springfield Gardens South-Brookville",1980,,70933.5,,,,,
+"Springfield Gardens South-Brookville",1990,,91394.4,,,,,
+"Springfield Gardens South-Brookville",2000,1311.2,81183.7,7.9,86.7,2.9,1.5,34.5
+"Springfield Gardens South-Brookville",2010,1710.5,90751.6,8,86.4,1.9,1.5,38.2
+"Springfield Gardens South-Brookville",2020,1620.8,88335.2,6.7,86.1,2.3,2.1,37.6
+"Spuyten Duyvil-Kingsbridge",2000,1126.9,69289.8,25.9,9.3,56.8,6.3,29.8
+"Spuyten Duyvil-Kingsbridge",2010,1382.5,79397.1,36.2,6.6,48.6,6.3,29.5
+"Spuyten Duyvil-Kingsbridge",2020,1520.1,75590.8,37.6,8.9,44.7,5.7,28.8
+"St. Albans",1970,838.4,62503.8,,,,,7
+"St. Albans",1980,,57474,,,,,
+"St. Albans",1990,,78156.7,,,,,
+"St. Albans",2000,1043.8,74232.1,3.7,94.4,0.6,0.6,27.4
+"St. Albans",2010,1212.7,82642.9,6.2,88.2,1.4,1.8,35.4
+"St. Albans",2020,1333.3,82437.8,6.3,86.3,1.5,2.5,36
+"Stapleton-Rosebank",2000,854.6,59056.9,23.6,21.7,45.6,6.5,21.2
+"Stapleton-Rosebank",2010,1090.2,57653.6,29.4,18.8,39,10.8,30.3
+"Stapleton-Rosebank",2020,1102.9,61256.9,27.1,21.2,35.3,13,32.7
+"Starrett City",1980,,45943.3,,,,,
+"Starrett City",1990,,32255.9,,,,,
+"Starrett City",2000,507.7,22779.1,18.4,43.2,32,4.7,32.4
+"Starrett City",2010,949.7,27984.7,21,45.2,29.3,2.5,31.3
+"Starrett City",2020,804.3,29789,18.4,56.1,20.7,3.7,30.1
+"Steinway",1970,684.1,59172.1,,,,,35.4
+"Steinway",1980,,48802.9,,,,,
+"Steinway",1990,,63629.1,,,,,
+"Steinway",2000,1125.1,60434.2,19.6,1.8,61.1,11.3,45.8
+"Steinway",2010,1484.5,68062.3,22.4,1.9,64.4,9.1,40.3
+"Steinway",2020,1740.6,79622.6,19.5,2.6,64.5,10.9,36.9
+"Stuyvesant Heights",1970,545.4,32822,,,,,6.6
+"Stuyvesant Heights",1980,,24784.7,,,,,
+"Stuyvesant Heights",1990,,32299.6,,,,,
+"Stuyvesant Heights",2000,743.2,36448,14.9,82.5,0.8,1,16.2
+"Stuyvesant Heights",2010,1019.6,42481.7,21.2,69.8,4.6,2.9,21.1
+"Stuyvesant Heights",2020,1246.1,55145.7,16.3,62.7,14.1,4,21
+"Stuyvesant Town-Cooper Village",1970,1204.5,97083.3,,,,,13.2
+"Stuyvesant Town-Cooper Village",1980,,82776.7,,,,,
+"Stuyvesant Town-Cooper Village",1990,,108812.8,,,,,
+"Stuyvesant Town-Cooper Village",2000,1480.5,103113.6,5.4,5.1,79.8,9,15.8
+"Stuyvesant Town-Cooper Village",2010,2000.7,106728.8,6,4.9,70.2,16.4,20.7
+"Stuyvesant Town-Cooper Village",2020,2615.4,122764.5,8,4.5,72.2,12.3,21.2
+"Sunset Park East",1970,527.4,48676.6,,,,,25.6
+"Sunset Park East",1980,,34425.4,,,,,
+"Sunset Park East",1990,,46448.4,,,,,
+"Sunset Park East",2000,939.8,41285.7,41.7,2.2,17.8,35.6,55.4
+"Sunset Park East",2010,1140.1,39316.8,33.2,1.9,14.1,49.1,57.9
+"Sunset Park East",2020,1299,49219.5,31.3,1.7,13.8,51.6,57.6
+"Sunset Park West",1970,508.1,40506.7,,,,,15.7
+"Sunset Park West",1980,,29052.6,,,,,
+"Sunset Park West",1990,,42138.7,,,,,
+"Sunset Park West",2000,961.5,49727.2,67.9,4.3,13.9,11.5,42.4
+"Sunset Park West",2010,1234.2,47801.4,62,3.1,17.7,15.6,43.6
+"Sunset Park West",2020,1415.2,54306.6,60.3,3.4,18.7,15.8,41.8
+"Todt Hill-Emerson Hill-Heartland Village-Lighthouse Hill",2000,1073.9,98214,6.8,1.5,78.3,12.5,21.6
+"Todt Hill-Emerson Hill-Heartland Village-Lighthouse Hill",2010,1232.9,98784.6,9.2,2.5,74.3,13.2,24.9
+"Todt Hill-Emerson Hill-Heartland Village-Lighthouse Hill",2020,1318.4,101148.9,10.4,1.9,69.5,16.4,27.7
+"Turtle Bay-East Midtown",1970,1466.9,80043.6,,,,,19.1
+"Turtle Bay-East Midtown",1980,,83944.7,,,,,
+"Turtle Bay-East Midtown",1990,,110308.2,,,,,
+"Turtle Bay-East Midtown",2000,2054.5,119740.6,5,2.3,79.9,11.9,28.9
+"Turtle Bay-East Midtown",2010,2219.8,128150.5,6,2.1,75.9,14.2,25.2
+"Turtle Bay-East Midtown",2020,2595.3,149336.1,6,1.5,74.2,16.2,25.1
+"University Heights-Morris Heights",2000,749,30834.8,57.1,39.9,1.2,1,32.2
+"University Heights-Morris Heights",2010,897.6,29557.1,66.5,30.1,1.6,0.6,39.3
+"University Heights-Morris Heights",2020,1027.4,28865.8,70.2,26.4,1.2,1.5,40.8
+"Upper East Side-Carnegie Hill",1970,1629.8,101285.4,,,,,19.8
+"Upper East Side-Carnegie Hill",1980,,108524.4,,,,,
+"Upper East Side-Carnegie Hill",1990,,181251.8,,,,,
+"Upper East Side-Carnegie Hill",2000,1987.7,180850.9,3.7,1.1,90.2,4.3,18.2
+"Upper East Side-Carnegie Hill",2010,2058.7,177454.7,5,1.3,86.5,5.4,16.9
+"Upper East Side-Carnegie Hill",2020,2280.6,180034.7,6.9,0.9,82.9,6.8,18.5
+"Upper West Side",1970,879.3,49668.9,,,,,23
+"Upper West Side",1980,,49712.8,,,,,
+"Upper West Side",1990,,82718.9,,,,,
+"Upper West Side",2000,1347.6,94821.4,17,10.5,66,5.3,21.2
+"Upper West Side",2010,1689.5,104853.3,14.9,8.3,67.8,6.4,21.2
+"Upper West Side",2020,1861.8,123693.1,16.4,6,66.8,8.2,21.5
+"Van Cortlandt Village",2000,887.2,44798.9,57.4,19.6,16.2,5.3,36.9
+"Van Cortlandt Village",2010,1074.4,46298,63.8,20,11.2,3.4,39.9
+"Van Cortlandt Village",2020,1218.8,43868.1,69.7,15.9,8.8,3.2,43.7
+"Van Nest-Morris Park-Westchester Square",2000,953,53004.4,41.1,8.7,39.5,8.4,27.4
+"Van Nest-Morris Park-Westchester Square",2010,1178.5,49849.6,54.5,9.2,25.4,8.7,29.7
+"Van Nest-Morris Park-Westchester Square",2020,1264.4,51753.6,51.6,11.2,24.3,10.5,31.4
+"Washington Heights North",1970,614.3,47334,,,,,41.1
+"Washington Heights North",1980,,37393.5,,,,,
+"Washington Heights North",1990,,46896.8,,,,,
+"Washington Heights North",2000,891.2,44059.3,71.3,4.1,21.2,2.2,53.7
+"Washington Heights North",2010,1135.7,51113.9,65.4,4.7,25.9,2.9,46.1
+"Washington Heights North",2020,1367.9,60155.8,62.7,4,28.6,2.8,46.2
+"Washington Heights South",1970,590.9,42918.7,,,,,36.3
+"Washington Heights South",1980,,30671.3,,,,,
+"Washington Heights South",1990,,38895.6,,,,,
+"Washington Heights South",2000,822.1,39781.6,76.2,13.2,6.9,2.6,53.9
+"Washington Heights South",2010,1021.7,41049.8,72.1,12.1,10.8,2.7,50.5
+"Washington Heights South",2020,1180,56021.7,71.4,9.7,14,3.3,47.4
+"West Brighton",1970,927.3,63915.9,,,,,26.7
+"West Brighton",1980,,43045.2,,,,,
+"West Brighton",1990,,43753,,,,,
+"West Brighton",2000,787,40418.7,2.3,2.7,93.6,0.7,54.2
+"West Brighton",2010,1025.4,45356.9,1.1,1.1,96.7,0.7,59.3
+"West Brighton",2020,1096.1,44818,4,1.4,91.1,0.8,59.8
+"West Concourse",2000,797.4,30823.1,68.2,26,1.6,2.5,42
+"West Concourse",2010,961.6,33677.1,70,23.9,2.2,2.3,46.1
+"West Concourse",2020,1087.2,32115.7,71.2,22.2,2.7,2.3,45.9
+"West Farms-Bronx River",2000,840.5,36274.2,60.6,30.3,3.6,3.3,28.9
+"West Farms-Bronx River",2010,1028.9,37264.5,67.8,24.5,2,2.7,37.1
+"West Farms-Bronx River",2020,1116.8,37280.8,64.2,26.3,2.8,3.9,42.6
+"West New Brighton-New Brighton-St. George",2000,854.9,55018.2,24.4,34.3,34.2,5.6,20.3
+"West New Brighton-New Brighton-St. George",2010,1084.4,52662.4,27.7,36.6,28.4,4.9,20.3
+"West New Brighton-New Brighton-St. George",2020,1110.9,56633.6,33.6,30.9,26.2,6,24.1
+"West Village",1970,946.8,56913.7,,,,,14.8
+"West Village",1980,,58890.1,,,,,
+"West Village",1990,,95159.1,,,,,
+"West Village",2000,1797,109089.3,5.5,3.4,82.6,7.5,18.2
+"West Village",2010,2128.4,119657,5.8,1.7,80.6,8.6,18.4
+"West Village",2020,2435.1,145455.4,6.4,2.2,79.7,8.1,17
+"Westchester-Unionport",2000,941.3,52618.3,58.8,17,11.8,8.8,25.8
+"Westchester-Unionport",2010,1200.2,49022.1,61.7,14.8,5.6,14.5,31
+"Westchester-Unionport",2020,1330.8,53565.4,60.8,15.7,4.5,14.1,35.2
+"Westerleigh",2000,1043.3,94707.7,7.4,1.7,84.1,5.4,10.2
+"Westerleigh",2010,1201.6,94792.8,11.9,1.7,76.7,7.3,14.5
+"Westerleigh",2020,1217.4,96159.3,16.4,3.2,69.6,9.4,19.3
+"Whitestone",1970,1013.9,87684.8,,,,,15
+"Whitestone",1980,,73748.2,,,,,
+"Whitestone",1990,,87150.1,,,,,
+"Whitestone",2000,1276.5,86155.9,8.5,0.5,77.3,12.4,30.1
+"Whitestone",2010,1648.4,88943.6,14.5,0.5,68.1,15.4,31.2
+"Whitestone",2020,1654.4,88954.3,14.7,0.4,60.9,22.3,35.7
+"Williamsbridge-Olinville",2000,939,50532.7,19.4,73.1,4.4,2,39.2
+"Williamsbridge-Olinville",2010,1140.7,46602.6,22,71.7,2.4,1.7,38.1
+"Williamsbridge-Olinville",2020,1280.4,51032.4,27.8,65.6,2.6,1.7,38.1
+"Williamsburg",1970,522.9,35433,,,,,31.1
+"Williamsburg",1980,,26501.5,,,,,
+"Williamsburg",1990,,29340.4,,,,,
+"Williamsburg",2000,701.1,21650.6,12.4,1.9,72.4,0.3,14.8
+"Williamsburg",2010,856,23152.1,11.5,2.4,85.4,0.1,11.7
+"Williamsburg",2020,993.3,29668.8,8.3,3.4,87.1,0.5,12.6
+"Windsor Terrace",1970,645.8,60715.5,,,,,17
+"Windsor Terrace",1980,,47236.3,,,,,
+"Windsor Terrace",1990,,66653.7,,,,,
+"Windsor Terrace",2000,1100.4,71431.6,17.5,8.9,62.7,8.6,28.4
+"Windsor Terrace",2010,1501.5,91295.7,15.6,5.8,66,9.8,23.6
+"Windsor Terrace",2020,1884.1,113002.7,12.7,5.1,67.8,10,19.4
+"Woodhaven",1970,659,64398.6,,,,,15
+"Woodhaven",1980,,54738.2,,,,,
+"Woodhaven",1990,,68864.4,,,,,
+"Woodhaven",2000,1067,64449.8,43.7,6,30.2,15,42
+"Woodhaven",2010,1367.8,64575.2,52.7,5.9,16.4,22.2,45.1
+"Woodhaven",2020,1516.9,74112.1,55.4,3.2,14.7,23.6,49.6
+"Woodlawn-Wakefield",2000,1038.1,67905.1,13.3,58.4,22.3,3.9,40.3
+"Woodlawn-Wakefield",2010,1252.5,61892.6,15.6,62.8,16.4,3.4,41.9
+"Woodlawn-Wakefield",2020,1386.9,69033.2,17.6,58.6,14.8,4.6,44.1
+"Woodside",1970,741.9,58210.4,,,,,28.8
+"Woodside",1980,,49816,,,,,
+"Woodside",1990,,64631.9,,,,,
+"Woodside",2000,1051.6,57757.4,32.5,1.8,28.1,35.6,62.3
+"Woodside",2010,1344.5,61836.5,34.3,1.7,24.1,37.7,56.8
+"Woodside",2020,1470.1,62296.6,33,1,22.6,40.7,58.3
+"Yorkville",1970,976.1,55703.1,,,,,22.9
+"Yorkville",1980,,55889.4,,,,,
+"Yorkville",1990,,88905.9,,,,,
+"Yorkville",2000,1645.1,98339.2,7.6,4,80,7.3,22.2
+"Yorkville",2010,1956.6,103881.9,9.1,3,76.9,9.3,21.7
+"Yorkville",2020,2188.7,115055.3,10.4,2.6,74.2,9.8,22.9
+"park-cemetery-etc-Bronx",2000,865.7,59638.2,31.1,55.6,2,9.7,46.9
+"park-cemetery-etc-Bronx",2010,1179,52006.3,57.3,28.2,8,6.5,37.3
+"park-cemetery-etc-Bronx",2020,994.9,28150.2,27.1,39.5,11.7,2.7,26.4
+"park-cemetery-etc-Brooklyn",1970,0,24774.7,,,,,4.8
+"park-cemetery-etc-Brooklyn",1980,,49410.7,,,,,
+"park-cemetery-etc-Brooklyn",1990,,83741.7,,,,,
+"park-cemetery-etc-Brooklyn",2000,1040.6,62275.9,17.6,26.5,38.2,2.9,75
+"park-cemetery-etc-Brooklyn",2010,1848.6,75520.9,20.7,18,57.7,0,7.7
+"park-cemetery-etc-Brooklyn",2020,2912.9,118291.9,14.6,16.5,56.7,9.1,27.1
+"park-cemetery-etc-Manhattan",1970,0,18807.7,,,,,3.3
+"park-cemetery-etc-Manhattan",1980,,33030.5,,,,,
+"park-cemetery-etc-Manhattan",1990,,65802.9,,,,,
+"park-cemetery-etc-Manhattan",2000,5119.8,155157.6,2.4,7.3,90.2,1.2,24.4
+"park-cemetery-etc-Manhattan",2010,,,30.6,50.4,16.5,0.4,10.2
+"park-cemetery-etc-Manhattan",2020,,,23.9,52.1,18.7,4.3,17.7
+"park-cemetery-etc-Queens",1970,851.3,83415.9,,,,,18.5
+"park-cemetery-etc-Queens",1980,,64905.1,,,,,
+"park-cemetery-etc-Queens",1990,,99391.2,,,,,
+"park-cemetery-etc-Queens",2000,1262.7,101800.5,12.7,6.6,66.4,15.2,29.4
+"park-cemetery-etc-Queens",2010,1912.9,99262.7,14.8,13.7,47.9,21.2,37.2
+"park-cemetery-etc-Queens",2020,,,49.3,0,38.8,11.9,29.9

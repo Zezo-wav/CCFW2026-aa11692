@@ -1,0 +1,23 @@
+{
+  "death-by-audio": {
+    "note": "PLACEHOLDER entry: shows how venue media works. Replace the images, or delete this entry.",
+    "media": [
+      {
+        "type": "compare",
+        "before": "img/placeholder-before.svg",
+        "after": "img/placeholder-after.svg",
+        "beforeLabel": "1980s",
+        "afterLabel": "Today",
+        "caption": "Placeholder: a 1980s tax photo of 49 S 2nd St next to a current photo.",
+        "credit": "Credit goes here"
+      },
+      {
+        "type": "streetview",
+        "lat": 40.71484,
+        "lng": -73.966685,
+        "heading": 210,
+        "caption": "The block as it looks now."
+      }
+    ]
+  }
+}

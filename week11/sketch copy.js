@@ -1,8 +1,8 @@
-let searchWh = 0.0424;          // Wh per Google search (Google 2009, adjusted: arXiv 2407.16894)
-let waterPerWh = 1.08;          // mL of water per Wh (Google, 2025)
-let overhead = 2.4;             // whole data center vs. GPU only (Google, 2025)
-let chatgptPerDay = 2500000000; // ChatGPT prompts per day (OpenAI, 2025)
-let poolMl = 2500000000;        // mL in an Olympic pool
+let searchWh = 0.0424;          
+let waterPerWh = 1.08;         
+let overhead = 2.4;           
+let chatgptPerDay = 2500000000;
+let poolMl = 2500000000;       
 
 let options = [
   { label: "OpenAI's claim", water: 0.32, note: "Sam Altman, 2025 (no method published)" },
@@ -11,13 +11,12 @@ let options = [
   { label: "Image",     file: "image_generation.csv" }
 ];
 
-let choice = 0;   // selected button
-let shown = 0;    // drops drawn so far
+let choice = 0;   
+let shown = 0;   
 
 function setup() {
   createCanvas(800, 500);
 
-  // load each CSV file from the media folder
   for (let i = 1; i < options.length; i++) {
     loadTable("media/" + options[i].file, "csv", "header", function (table) {
       gotTable(i, table);
@@ -25,7 +24,7 @@ function setup() {
   }
 }
 
-// median energy of all models in the file, turned into water per prompt
+
 function gotTable(i, table) {
   let values = [];
   for (let v of table.getColumn("total_gpu_energy")) {
@@ -41,11 +40,6 @@ function draw() {
 
   let o = options[choice];
   fill(255);
-  // if (o.water === undefined) {
-  //   textSize(16);
-  //   text("Loading " + o.file + "...", 30, 110);
-  //   return;
-  // }
 
   let searchWater = searchWh * waterPerWh;
   let ratio = o.water / searchWater;
@@ -55,7 +49,7 @@ function draw() {
   textSize(13);
   text(o.note, 30, 135);
 
-  // one circle per Google search, added a few at a time
+  
   if (shown < ratio) shown += 2;
   let size = min(40, floor(sqrt((740 * 250) / ratio)));
   let perRow = floor(740 / size);
@@ -66,7 +60,7 @@ function draw() {
     circle(x, y, size * 0.7);
   }
 
-  // scale up to a year of ChatGPT
+  
   let pools = (o.water * chatgptPerDay * 365) / poolMl;
   fill(255);
   textSize(16);

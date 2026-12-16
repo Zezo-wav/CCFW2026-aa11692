@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DIY spaces along the L</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/scrollama@3.2.0/build/scrollama.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 1. the real street map fills the screen -->
+  <div id="map"></div>
+  <!-- 2. a color wash that changes with the decade (sketch.js: DECADE_LOOKS) -->
+  <div id="tint"></div>
+  <!-- 3. the p5 canvas draws the story on top -->
+  <div id="overlay"></div>
+  <!-- 4. the story text scrolls over everything (built from chapters.json) -->
+  <article id="story"></article>
+
+  <div id="top-right">
+    <div id="year-box"><span id="year-big">1970</span><span id="year-sub"></span></div>
+    <!-- one neighborhood's rent, DIY spaces and residents (areas.js) -->
+    <aside id="stats-panel" class="hidden"></aside>
+  </div>
+
+  <div id="bottom-right">
+    <!-- what the neighborhood shading means (areas.js) -->
+    <div id="shade-legend" class="hidden"></div>
+    <details id="legend" open>
+      <summary>Legend</summary>
+      <div><span class="swatch pin"></span>DIY space, named (while open)</div>
+      <div><span class="swatch glow"></span>DIY spaces, unnamed (by neighborhood)</div>
+      <div><span class="swatch landmark"></span>Licensed landmark</div>
+      <div><span class="swatch line"></span>The L train</div>
+      <div><span class="swatch trail"></span>Average position, per decade</div>
+      <div><span class="swatch media"></span>Has photos or video (click)</div>
+    </details>
+  </div>
+
+  <!-- photos and videos for one venue (media.js, venue_media.json) -->
+  <div id="venue-panel" class="hidden">
+    <div class="venue-box"><button class="venue-close" aria-label="Close">×</button><div class="venue-body"></div></div>
+  </div>
+
+  <div id="controls" class="hidden">
+    <button id="back">← Story</button>
+    <button id="play">Play</button>
+    <input id="year" type="range" min="1965" max="2026" step="0.1" value="2026">
+    <select id="shade-select" aria-label="Shade neighborhoods by">
+      <option value="">No shading</option>
+      <option value="median_rent">Median rent</option>
+      <option value="median_income">Household income</option>
+      <option value="pct_hispanic">Hispanic residents</option>
+      <option value="pct_black">Black residents</option>
+      <option value="pct_white">White residents</option>
+      <option value="pct_asian">Asian residents</option>
+      <option value="pct_foreign_born">Born abroad</option>
+      <option value="diy">DIY spaces</option>
+    </select>
+  </div>
+
+  <script src="sketch.js"></script>
+  <script src="areas.js"></script>
+  <script src="media.js"></script>
+  <script src="story.js"></script>
+</body>
+</html>
